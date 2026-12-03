@@ -25,3 +25,4 @@ rustc-ice-*.txt
 
 # Advent of Code puzzle inputs (not to be shared publicly)
 **/input.txt
+.DS_Store
