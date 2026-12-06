@@ -37,9 +37,7 @@ in any programming language.
 |-----|:------:|:------:|----------|
 | 01 | ⭐ | ⭐ | [day_01](2026/day_01/src/main.rs) |
 | 02 | ⭐ | ⭐ | [day_02](2026/day_02/src/main.rs) |
-
-
-| 05 | ⭐ |   | [day_02](2026/day_02/src/main.rs) |
+| 05 | ⭐ |    | [day_02](2026/day_02/src/main.rs) |
 
 ## Repository layout
 
