@@ -1,29 +1,11 @@
-use std::fs::File;
-use std::io::prelude::*;
-use std::path::Path;
 use std::collections::HashMap;
+use utils::read_as_single;
 
 fn main() {
     let colors: [char; 6] = ['r', 'v', 'b', 'g', 'y', 'o']; 
 
-    let file_path = concat!(env!("CARGO_MANIFEST_DIR"), "/src/files/input.txt");
-        
-
-    let path = Path::new(file_path);
-    let display = path.display();
-
-    let mut file = match File::open(&path) {
-        Err(why) => panic!("couldn't open {}: {}", display, why),
-        Ok(file) => file,
-    };
-
-    let mut s = String::new();
-    match file.read_to_string(&mut s) {
-        Err(why) => panic!("couldn't read {}: {}", display, why),
-        Ok(_) => println!("{} contains:\n{}", display, s),
-    }
-
-    let mut chars: Vec<char> = s.chars().collect();
+    let input_line = read_as_single("input.txt");
+    let mut chars: Vec<char> = input_line.chars().collect();
 
     let first_sum = calculate(&mut chars);
     println!("First: {}", first_sum);
@@ -61,9 +43,7 @@ fn calculate(chars: &mut Vec<char>) -> i32 {
         if first_score != second_score {
             diff = ((second_score - first_score + 5) % 6) + 1;
         }
-
-        //println!("First: {} => {} {} Next: {} => {} {} = Diff {}", i, chars[i], first_score, i + 1, chars[i + 1], second_score, diff);
-
+        
         total_sum += diff;
     }
 

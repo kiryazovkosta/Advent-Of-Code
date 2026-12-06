@@ -3,13 +3,44 @@
 version = 4
 
 [[package]]
+name = "aoc2020_day_01"
+version = "0.1.0"
+dependencies = [
+ "utils",
+]
+
+[[package]]
+name = "aoc2022_day_01"
+version = "0.1.0"
+dependencies = [
+ "utils",
+]
+
+[[package]]
 name = "day_01"
 version = "0.1.0"
+dependencies = [
+ "utils",
+]
 
 [[package]]
 name = "day_02"
 version = "0.1.0"
+dependencies = [
+ "utils",
+]
+
+[[package]]
+name = "day_04"
+version = "0.1.0"
 
 [[package]]
 name = "day_05"
+version = "0.1.0"
+dependencies = [
+ "utils",
+]
+
+[[package]]
+name = "utils"
 version = "0.1.0"

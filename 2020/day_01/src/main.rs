@@ -1,17 +1,14 @@
+use utils::read_as_lines;
+
 const TARGET: i32 = 2020;
 
-fn main() -> std::io::Result<()> {    
-    let mut numbers: Vec<i32> = std::fs::read_to_string("src/files/01.txt")?
-        .lines()
-        .map(|line| line.trim().parse().unwrap())
-        .collect();
+fn main() {
+    let mut numbers: Vec<i32> = read_as_lines("input.txt");
 
     numbers.sort();
 
     println!("Firts value is: {}", first(&numbers));
     println!("Second value is: {}", second(&numbers));
-    
-    Ok(())
 }
 
 fn first(numbers: &Vec<i32>) -> i32 {

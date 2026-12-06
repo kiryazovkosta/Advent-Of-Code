@@ -1,14 +1,8 @@
-use std::{collections::HashMap, fs::read_to_string};
-
+use std::collections::HashMap;
+use utils::read_as_lines;
 
 fn main() {
-    let file = concat!(env!("CARGO_MANIFEST_DIR"), "/src/files/input.txt");
-    let numbers: Vec<i32> = 
-        read_to_string(&file)
-        .unwrap()
-        .lines()
-        .map(|s| s.parse::<i32>().unwrap())
-        .collect();
+    let numbers: Vec<i32> = read_as_lines("input.txt");
 
     let mut counts:HashMap<i32, i32>  = HashMap::new();
     for number in numbers.iter() {

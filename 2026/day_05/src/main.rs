@@ -1,23 +1,9 @@
-use std::{fs::File, io::Read, path::Path};
+use utils::read_as_single;
 
 fn main() {
-    let file_path = concat!(env!("CARGO_MANIFEST_DIR"), "/src/files/input.txt");
-        
-    let path = Path::new(file_path);
-    let display = path.display();
+    let input_line = read_as_single("input.txt");
 
-    let mut file = match File::open(&path) {
-        Err(why) => panic!("couldn't open {}: {}", display, why),
-        Ok(file) => file,
-    };
-
-    let mut s = String::new();
-    match file.read_to_string(&mut s) {
-        Err(why) => panic!("couldn't read {}: {}", display, why),
-        Ok(_) => println!("{} contains:\n{}", display, s),
-    }
-
-    let operators = s
+    let operators = input_line
         .split_whitespace()
         .map(|t| t.trim_matches(|c| c == '[' || c == ']'))
         .collect::<Vec<&str>>();
