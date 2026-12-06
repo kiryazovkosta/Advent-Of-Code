@@ -17,7 +17,7 @@ in any programming language.
 |------|-------|
 | [2022](#2022) | ⭐ 2 |
 |------|-------|
-| [2026](#2026) | ⭐ 4 |
+| [2026](#2026) | ⭐ 5 |
 
 ### 2020
 
@@ -37,6 +37,9 @@ in any programming language.
 |-----|:------:|:------:|----------|
 | 01 | ⭐ | ⭐ | [day_01](2026/day_01/src/main.rs) |
 | 02 | ⭐ | ⭐ | [day_02](2026/day_02/src/main.rs) |
+
+
+| 05 | ⭐ |   | [day_02](2026/day_02/src/main.rs) |
 
 ## Repository layout
 
